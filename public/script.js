@@ -45,12 +45,6 @@ checkBoxes.forEach((checkbox)=>{
 
 socket.on('checkbox-board:server',(data)=>{
 
-//     data.forEach((item) => {
-//     const id = item[0];
-//     const checked = item[1];
-
-//     console.log(id, checked);
-// });
   data.forEach(([id,checked]) => {
     const checkBox = document.getElementById(id);
     if(checkBox){
@@ -90,20 +84,6 @@ checkBoxContainer.addEventListener('click',(event)=>{
     
 })
 
-/**
- * error: Rate Limiting
- */
-
-// socket.on('server-error:backend',(data)=>{
-//     const message = typeof data?.error === 'string'
-//         ? data.error
-//         : 'Something went wrong. Please try again.';
-//         // ToastMessage(message);
-
-    
-
-    
-// })
 
 function ToastMessage(message){
 const toast = document.createElement('section');
